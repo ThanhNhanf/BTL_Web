@@ -1,0 +1,488 @@
+body{
+    min-height: 100vh;
+}
+.header, .footer{
+    background-color: rgba(11, 10, 10, 0.8);
+    width: 100%;
+    min-width: 1200px;
+    height: 8px;
+}
+.wapper_head_menu{
+    background-image: linear-gradient(to right,#0a0605,#0e0905);
+    min-width: 1200px;
+    width: 100%;
+    height: 100px;
+}
+.container_head_menu{
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 1200px;
+    height: 100px;
+    margin: 0 auto;
+}
+#search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: 36px;
+    width: 25%;
+}
+#search form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height:36px;
+    background-color: white ;
+    border-radius: 20px;
+    width: auto;
+}
+#search input{
+    width: 0px;
+    height: 36px;
+    display: inline-block;
+    position: relative;
+    font-size: 18px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    padding: 0;
+    left: 15px;
+    transition: width 1s ease-in-out;
+}
+#search button{
+    display: flex;
+    font-size: 15px;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: white;
+    transition: background-color 1s;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    z-index: 1;
+}
+#search button:hover{
+    background-color: rgb(92, 161, 230);
+    color: white;
+}
+#search:hover input{
+   width: 250px;
+   padding-left: 5px;
+}
+.container_head_menu #logo{
+    display: flex;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    width: 600px;
+}
+#logo img{
+    width: 200px;
+    height: 100%;
+}
+.container_head_menu .menu_and_contact{
+    width: 600px;
+    height: 100%;
+}
+.container_head_menu .menu_and_contact .contact_mini{
+    width: 600px;
+    height: 30%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    color: white;
+}
+.container_head_menu .menu_and_contact .menu_mini{
+    width: 600px;
+    height: 70%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.container_head_menu .menu_and_contact .contact_mini p{
+    font-size: 20px;
+    margin:  0 25px 0 10px ;
+}
+.container_head_menu .menu_and_contact .contact_mini .phone{
+    animation: phoneup 1s ease-in infinite alternate;
+}
+@keyframes phoneup{
+    0%{
+        transform: rotate(-10deg);
+    }
+    100%{
+        transform: rotate(10deg);
+    }
+}
+#login, #buy, #listlike, #notification{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 2px solid white;
+    margin: 0 5px 0 5px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    transition: all 0.8s;
+}
+#login a, #buy a, #listlike a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    color: white;
+    transition: all 0.8s;
+}
+#listlike:hover{border: 2px solid red;}#listlike:hover a{color:red;}
+#notification:hover{border: 2px solid rgba(255, 255, 0, 0.715);color: rgba(255, 255, 0, 0.715);}
+#buy:hover{border: 2px solid rgb(92, 161, 230);}#buy:hover a{color: rgb(92, 161, 230);}
+#login:hover{border: 2px solid rgb(92, 161, 230);}#login:hover a{color:rgb(92, 161, 230);}
+.wapper_head_menu_choose{
+    background-color: rgba(11, 10, 10, 0.8);
+    min-width: 1200px;
+    width: 100%;
+    height: 45px;
+}
+.wapper_head_menu_choose #container{
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+}
+.wapper_head_menu_choose #container ul{
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+}
+.wapper_head_menu_choose #container ul li{
+    display: flex;
+    width: 130px;
+    height: 45px;
+}
+.wapper_head_menu_choose #container ul a{
+    display: inline-flex;
+    width: 130px;
+    padding-top: 8px;
+    height: 29px;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.553);
+    font-size: 18px;
+    transition: all 1s;
+    font-weight: bold;
+    border-radius: 0 0 20px 20px;
+}
+.wapper_head_menu_choose #container li:last-child{
+    text-align: end;
+    margin-left: 450px;
+    align-items: center;
+    justify-content: center;
+}
+.wapper_head_menu_choose #container ul a:hover{
+    background-color:#0e0905;
+    color: white;
+}
+.wapper_head_menu_choose #container #gioithieu a{
+    background-color:#0e0905;
+    color: white;
+}
+#notification_on{
+    position: absolute;
+    top: 0;
+    width: 0px;
+    height: auto;
+    background-color: rgba(0, 0, 0, 0.826);
+    text-align: center;
+    font-size: 20px;
+    padding-top: 20px;
+    color: white;
+    z-index: 1;
+    overflow: hidden;
+    transition: all 1s;
+}
+#notification_on p{
+    display: none;
+}
+/*-------------------------------------center-------------------------------------*/
+.wapper_bottom{
+    background-color:rgb(34, 34, 34);
+    width: 100%;
+    height: 500px;
+}
+.wapper_bottom  #container_btt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+}
+.wapper_bottom  #container_btt .infor{
+    display:block;
+    position: relative;
+    color:white;
+    width: 300px;
+    height: 500px;
+}
+.wapper_bottom  #container_btt .box_img{
+    position: relative;
+    width: 660px;
+    height: 434px;
+    overflow: hidden;
+    left: 30px;
+    border-radius: 10px;
+}
+.wapper_bottom  #container_btt .infor h3{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 35px;
+}
+.wapper_bottom  #container_btt .infor p{
+    font-size: 20px;
+}
+
+.wapper_bottom2{
+    background-color:rgb(120, 114, 114);
+    width: 100%;
+    height: 500px;
+}
+.wapper_bottom2  #container_btt2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 1000px;
+    height: 100%;
+    margin: 0 auto;
+}
+.wapper_bottom2  #container_btt2 .infor{
+    display:block;
+    position: relative;
+    color:white;
+    width: 400px;
+    height: 100%;
+    left: 0px;
+}
+.wapper_bottom2  #container_btt2 .infor h3{
+    text-transform: uppercase;
+    font-size: 35px;
+    text-align: center;
+}
+.wapper_bottom2  #container_btt2 .infor p{
+    font-size: 20px;
+}
+.wapper_bottom2  #container_btt2 .box{
+    position: relative;
+    width: 900px;
+    height:500px;
+    overflow: hidden;
+}
+.wapper_bottom2  #container_btt2 .box_img{
+    position: relative;
+    width: 500px;
+    height: 300px;
+    overflow: hidden;
+    right: 30px;
+    border-radius: 40px;
+    top:20%;
+    left: 30px;
+}
+.wapper_bottom2  #container_btt2 .box_img img {
+    width: 500px;
+    height: 300px;
+}
+.wapper_bottom2  #container_btt2 .box figcaption{
+    width: 800px;
+    position: relative;
+    top:110px;
+    color: white;
+}
+
+/*------------------------------------end--------------------------------*/
+.wapper_infor_cs{
+    width: 100%;
+    height: 200px;
+    min-width: 1200px;
+}
+.wapper_infor_cs .container_infor_cs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+    padding-left: 70px;
+}
+.wapper_infor_cs .container_infor_cs div{
+    width: 250px;
+    height: 80px;
+    margin: 0 30px 0 30px ;
+    display: flex;
+    align-items: center;
+}
+.wapper_infor_cs .container_infor_cs div span:first-child{
+    height: 80px;
+    width: 80px;
+    display: block;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.wapper_infor_cs .container_infor_cs div svg{
+    width: 80px;
+    height: 50px;
+    display: block;
+    color: rgb(0,132,111);
+}
+.wapper_infor_cs .container_infor_cs div span:last-child p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.wapper_infor_cs .container_infor_cs div span:last-child p span{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/*------------------------------------------------------------*/
+.contact{
+    background-color: rgb(11, 10, 10);
+    width: 100%;
+    height: 400px;
+    min-width: 1200px;
+}
+.contact .wapper_contact{
+    display: flex;
+    align-items: center;
+    position: relative;
+        width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+}
+.contact .wapper_contact .block1{
+    width: 1200px;
+    height: 360px;
+    border-bottom: 2px solid gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact .wapper_contact .block2{
+    width: 1200px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact .wapper_contact .block2 span{
+    color: white;
+    font-size: 15px;
+}
+.contact .wapper_contact .block1 #bl1{
+    width: 300px;
+    height:250px;
+    margin-left:100px;
+    margin-right:50px;  
+    display: block;
+    color: white;  
+}
+.contact .wapper_contact .block1 #link{
+    width: 120px;
+    height:250px;
+    margin-left:50px;
+    margin-right:50px;
+    display: block;
+    color: white;  
+}
+.contact .wapper_contact .block1 #bl1 h3{
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 25px;
+
+}
+.contact .wapper_contact .block1 #bl1 p{
+    display: block;
+    position: relative;
+}
+.contact .wapper_contact .block1 #link a{
+    display: block;
+    position: relative;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.contact .wapper_contact .block1 #link a:hover{
+    color: rgb(92, 161, 230);
+    text-decoration: underline;
+}
+.contact .wapper_contact .block1 #social{
+    width: 300px;
+    height: 200px;
+    margin-right: 50px;
+}
+.contact .wapper_contact .block1 #social div{
+    width: 100%;
+    height: 180;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contact .wapper_contact .block1 #social p{
+   color: white;
+   display: block;
+   width: 300px;
+   height: 15px;
+   text-align: center;
+}
+.contact .wapper_contact .block1 #social a{
+    color: white;
+    margin: 0 5px 0 5px ;
+    cursor: pointer;
+    transition: all 1s;
+    z-index: 2;
+}
+.contact .wapper_contact .block1 #social a:nth-child(4){
+    margin: 0 5px 0 5px ;
+    cursor: pointer;
+    display: block;
+    width: 30px;
+    height: 30px;
+    border: 2px solid white;
+    text-align: center;
+    border-radius: 5px;
+}
+.contact .wapper_contact .block1 #social a:first-child:hover{
+    color: rgba(0, 123, 255, 0.765);
+}
+.contact .wapper_contact .block1 #social a:nth-child(2):hover{
+    color:aqua;
+}
+.contact .wapper_contact .block1 #social a:nth-child(3):hover{
+    color:rebeccapurple;
+}
+.contact .wapper_contact .block1 #social a:nth-child(4):hover{
+    color: rgb(0, 166, 255);
+    border-color: rgb(0, 166, 255);
+}
+.contact #tvn{
+    width: 300px;
+    height:250px;
+    margin-left:10px;
+    margin-right:10px;  
+    display: block;
+    color: white;  
+}
